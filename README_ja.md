@@ -135,6 +135,7 @@ C:> go install github.com/nyaosorg/nyagos@latest
 8. [アンインストール](doc/08-Uninstall_ja.md)
 9. [ビルド方法](doc/09-Build_ja.md)
 10. [SKKの設定](doc/10-SetupSKK_ja.md)
+11. [FAQ](doc/11-FAQ_ja.md)
 
 ライセンス
 ----------
