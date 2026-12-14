@@ -136,6 +136,7 @@ NYAGOS は New BSD License のもとで使用・複製・改変が可能です�
 / [HAYASHI-Masayuki](https://github.com/HAYASHI-Masayuki)
 / [naoyaikeda](https://github.com/naoyaikeda)
 / [emisjerry](https://github.com/emisjerry)
+/ [NoirHare](https://github.com/NoirHare)
 
 ### 開発者
 

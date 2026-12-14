@@ -136,6 +136,7 @@ You may use, copy, and modify NYAGOS under the New BSD License.
 / [HAYASHI-Masayuki](https://github.com/HAYASHI-Masayuki)
 / [naoyaikeda](https://github.com/naoyaikeda)
 / [emisjerry](https://github.com/emisjerry)
+/ [NoirHare](https://github.com/NoirHare)
 
 ### Author
 
