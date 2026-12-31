@@ -1,6 +1,6 @@
 module github.com/nyaosorg/nyagos
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/atotto/clipboard v0.1.4
@@ -27,7 +27,7 @@ require (
 	github.com/nyaosorg/go-windows-subst v0.1.0
 	github.com/yuin/gopher-lua v1.1.1
 	golang.org/x/sys v0.30.0
-	golang.org/x/text v0.22.0
+	golang.org/x/text v0.39.0
 )
 
 require (
